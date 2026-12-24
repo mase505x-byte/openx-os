@@ -1,0 +1,9 @@
+alpine-base
+ca-certificates
+dillo
+icewm
+lightdm-gtk-greeter
+linux-virt
+openssh
+xorg-server
+xterm
